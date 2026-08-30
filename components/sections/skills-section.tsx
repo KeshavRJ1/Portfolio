@@ -49,16 +49,16 @@ const skillCategories = [
     ],
   },
   {
-    title: "AI/ML & Data Science",
+    title: "AI/ML & Generative AI",
     color: "#F59E0B",
     skills: [
-      { name: "Machine Learning", icon: Brain },
-      { name: "Deep Learning", icon: Brain },
-      { name: "YOLOv8", icon: Eye },
-      { name: "OpenCV", icon: Eye },
+      { name: "Generative AI & LLMs", icon: Brain },
+      { name: "Agentic AI Systems", icon: Cpu },
+      { name: "Prompt Engineering", icon: Terminal },
+      { name: "Machine Learning & DL", icon: Brain },
+      { name: "YOLOv8 & OpenCV", icon: Eye },
       { name: "Streamlit", icon: BarChart3 },
-      { name: "NumPy", icon: Table },
-      { name: "Pandas", icon: Table },
+      { name: "NumPy & Pandas", icon: Table },
     ],
   },
   {

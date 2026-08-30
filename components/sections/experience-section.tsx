@@ -6,13 +6,20 @@ import { Briefcase, Calendar, MapPin } from "lucide-react"
 
 const experiences = [
   {
-    title: "Web Development Trainee",
-    company: "Sumago Infotech",
-    location: "India",
-    period: "Training Program",
+    title: "Generative AI & Agentic Systems Engineering Intern",
+    company: "Lenovo LEAP × AICTE × BharatCares",
+    location: "India (Virtual)",
+    period: "6-Week Internship",
     description:
-      "Developed proficiency in web development technologies including HTML, CSS, JavaScript, PHP, and MySQL. Built responsive web applications and gained hands-on experience with frontend and backend development.",
-    skills: ["HTML", "CSS", "JavaScript", "PHP", "MySQL"],
+      "Successfully completed the intensive 6-week AICTE internship under the Lenovo LEAP NextGen Scholar Program (a CSR initiative by Lenovo India, implemented by BharatCares). Explored cutting-edge Generative AI and Agentic Systems, engineered autonomous agent workflows, mastered prompt engineering techniques, and developed real-world AI applications under expert mentorship.",
+    skills: [
+      "Generative AI",
+      "Agentic AI Systems",
+      "Prompt Engineering",
+      "LLM Workflows",
+      "Real-World AI Applications",
+      "Problem Solving",
+    ],
     color: "#00D1FF",
   },
   {
@@ -32,6 +39,16 @@ const experiences = [
       "Flask",
     ],
     color: "#7C3AED",
+  },
+  {
+    title: "Web Development Trainee",
+    company: "Sumago Infotech",
+    location: "India",
+    period: "Training Program",
+    description:
+      "Developed proficiency in web development technologies including HTML, CSS, JavaScript, PHP, and MySQL. Built responsive web applications and gained hands-on experience with frontend and backend development.",
+    skills: ["HTML", "CSS", "JavaScript", "PHP", "MySQL"],
+    color: "#EC4899",
   },
 ]
 
