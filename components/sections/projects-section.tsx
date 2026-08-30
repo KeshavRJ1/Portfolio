@@ -6,20 +6,20 @@ import { ExternalLink, Github, Eye, Car, Shield, X, Info, Code2, ListChecks, Bot
 
 const projects = [
   {
-    title: "InterviewAce AI – AI Interview Coach",
+    title: "InterviewAce AI – Career & Interview Assistant",
     description:
-      "An AI-powered interview preparation coach that conducts dynamic mock interviews, evaluates candidate responses in real time, and provides personalized, actionable feedback to ace technical and behavioral rounds.",
+      "An AI-powered web application that helps students and graduates prepare for interviews and improve employability with resume ATS scoring, skill gap analysis, and real-time AI mock interviews.",
     longDescription:
-      "InterviewAce AI is an intelligent mock interview and career preparation platform designed to simulate realistic interview environments. Powered by advanced LLMs and natural language processing, the platform generates customized question sets tailored to specific job descriptions, evaluates candidate answers in real-time for technical accuracy and communication skills, and delivers comprehensive feedback reports with scoring breakdowns to accelerate career readiness.",
+      "InterviewAce AI is a full-featured intelligent career and interview assistant powered by Next.js 16, TypeScript, and Google Gemini API. It empowers job seekers by offering real-time AI mock interviews across HR, Technical, and Behavioral tracks, automated ATS resume scoring (0-100) with detailed feedback, skill gap analysis against target job requirements, structured learning paths, and an interactive progress analytics dashboard.",
     keyFeatures: [
-      "Adaptive AI mock interviews tailored for technical, behavioral, and HR roles",
-      "Real-time answer evaluation and constructive communication feedback",
-      "Resume and job description matching for personalized interview scenarios",
-      "Comprehensive performance analytics with strengths and scoring metrics",
-      "Interactive, responsive user interface designed for realistic interview coaching"
+      "AI Mock Interviews with real-time feedback across HR, Technical, and Behavioral tracks",
+      "ATS Resume Analysis & Scoring (0-100) with strengths, weaknesses, and improvement insights",
+      "Skill Gap Analysis comparing candidate skills directly against job requirements",
+      "Personalized Career Guidance with structured learning roadmaps and course recommendations",
+      "Modern full-stack architecture built with Next.js 16, React 19, PostgreSQL, and Gemini AI"
     ],
     image: "/projects/interviewace.jpg",
-    tech: ["Next.js", "React", "TypeScript", "Tailwind CSS", "OpenAI API", "Python"],
+    tech: ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS", "Gemini API", "PostgreSQL", "Drizzle ORM"],
     icon: Bot,
     color: "#38BDF8",
     links: {
@@ -27,20 +27,20 @@ const projects = [
     },
   },
   {
-    title: "Digital Memory Twin",
+    title: "Digital Memory Twin – Enterprise RAG Platform",
     description:
-      "An AI-driven digital twin and memory preservation system combining semantic embeddings, vector search, and conversational intelligence to capture, organize, and interact with personal knowledge and experiences.",
+      "An enterprise-grade knowledge retention and RAG AI platform designed for Smart India Hackathon (SIH) 2026 to capture expert experience and eliminate organizational knowledge loss.",
     longDescription:
-      "Digital Memory Twin is an advanced AI architecture designed to model, preserve, and retrieve personal knowledge, experiences, and historical narratives. By integrating high-dimensional vector embeddings with retrieval-augmented generation (RAG) pipelines, it builds an interactive digital persona capable of recalling memories and providing contextual reflections. The system provides a seamless bridge between modern semantic memory modeling and private, long-term personal legacy archiving.",
+      "Digital Memory Twin is an enterprise-grade AI knowledge retention platform built for SIH 2026. It preserves critical organizational tacit knowledge and eliminates single points of failure. The platform ingests multi-format documentation (PDF, DOCX, TXT), extracts semantic text, analyzes institutional knowledge risks, and provides instant, source-backed answers via a high-speed RAG engine powered by the Groq API (Llama 3.3 70B).",
     keyFeatures: [
-      "Semantic memory indexing and multi-modal knowledge ingestion",
-      "Vector embeddings and similarity search for high-precision recall",
-      "Context-aware RAG pipeline for conversational memory exploration",
-      "Interactive timeline and structured memory organization interface",
-      "Privacy-centric personal data architecture with secure query endpoints"
+      "AI Knowledge Assistant with RAG retrieval delivering source-backed answers and confidence scores",
+      "Knowledge Risk Analysis & Single Point of Failure (SPOF) detection across departments",
+      "Automated Knowledge Gap Detection with actionable capture recommendations",
+      "Multi-format document ingestion (PDF, DOCX, TXT) via pdfplumber and python-docx",
+      "Enterprise full-stack architecture with React 19, Vite, Python Flask, SQLAlchemy, and Groq API"
     ],
     image: "/projects/memory-twin.jpg",
-    tech: ["Python", "FastAPI", "LangChain", "Vector DB", "React", "OpenAI API"],
+    tech: ["React 19", "Python Flask", "Groq API (Llama)", "SQLAlchemy", "SQLite", "Tailwind CSS", "Recharts"],
     icon: Brain,
     color: "#EC4899",
     links: {
